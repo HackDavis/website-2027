@@ -1,0 +1,40 @@
+{
+  "rows": [
+    [
+      {
+        "name": "Figma",
+        "logo": "/Images/sponsors/logos/figma.png",
+        "url": "https://www.figma.com/"
+      },
+      {
+        "name": "UC Davis",
+        "logo": "/Images/sponsors/logos/ucdavis.png",
+        "url": "https://www.ucdavis.edu/"
+      }
+    ],
+    [
+      {
+        "name": "UC Davis",
+        "logo": "/Images/sponsors/logos/ucdavis.png",
+        "url": "https://www.ucdavis.edu/"
+      },
+      {
+        "name": "Figma",
+        "logo": "/Images/sponsors/logos/figma.png",
+        "url": "https://www.figma.com/"
+      }
+    ],
+    [
+      {
+        "name": "Figma",
+        "logo": "/Images/sponsors/logos/figma.png",
+        "url": "https://www.figma.com/"
+      },
+      {
+        "name": "UC Davis",
+        "logo": "/Images/sponsors/logos/ucdavis.png",
+        "url": "https://www.ucdavis.edu/"
+      }
+    ]
+  ]
+}
