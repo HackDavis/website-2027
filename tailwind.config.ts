@@ -18,6 +18,22 @@ export default {
         background: 'var(--background)',
         foreground: 'var(--foreground)',
       },
+      keyframes: {
+        // Sponsors section. Seaweed and bubbles animate inside their SVGs.
+        'sponsor-swim': {
+          to: { transform: 'translateX(var(--swim-shift))' },
+        },
+        'sponsor-float': {
+          from: {
+            transform: 'translateY(calc(var(--u) * var(--float-range) * -1))',
+          },
+          to: { transform: 'translateY(calc(var(--u) * var(--float-range)))' },
+        },
+      },
+      animation: {
+        'sponsor-swim': 'sponsor-swim var(--swim-duration) linear infinite',
+        'sponsor-float': 'sponsor-float 3s ease-in-out infinite alternate',
+      },
     },
   },
   plugins: [
