@@ -29,13 +29,13 @@ export default {
         },
         'fish-wiggle': {
           '0%, 100%': { transform: 'rotate(-1deg)' },
-          '50%': { transform: 'rotate(1deg)' },
+          '50%': { transform: 'rotate(4deg)' },
         },
       },
       animation: {
         'float-bob': 'float-bob 10s ease-in-out infinite',
         'float-sway': 'float-sway 25s ease-in-out infinite',
-        'fish-wiggle': 'fish-wiggle 3s ease-in-out infinite',
+        'fish-wiggle': 'fish-wiggle 2.5s ease-in-out infinite',
       },
     },
   },

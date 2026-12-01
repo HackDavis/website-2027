@@ -133,7 +133,7 @@ export default function FAQ() {
       />
 
       <div className="px-[13vw]">
-        <h1 className="pb-[4%] text-[4rem] font-bold tracking-[1.28px] text-[var(--color-faq-text)] font-[var(--font-metropolis)] max-[760px]:text-[2.5rem]">
+        <h1 className="pb-[4%] text-[4rem] font-bold tracking-[1.28px] text-[var(--color-faq-text)] font-metropolis max-[760px]:text-[2.5rem]">
           FAQ
         </h1>
 
@@ -144,7 +144,7 @@ export default function FAQ() {
                 <Item
                   header={({ state }) => (
                     <div className="flex w-full flex-row items-center justify-between">
-                      <p className="my-[0.5vw] text-[1.25rem] font-bold md:leading-[45px] tracking-[0.4px] text-[var(--color-faq-text)] font-[var(--font-metropolis)] max-[1048px]:text-base max-[760px]:text-[0.875rem] max-[760px]:py-[10px]">
+                      <p className="my-[0.5vw] text-[1.25rem] font-bold md:leading-[45px] tracking-[0.4px] text-[var(--color-faq-text)] font-metropolis max-[1048px]:text-base max-[760px]:text-[0.875rem] max-[760px]:py-[10px]">
                         {question}
                       </p>
                       <div className="relative w-[19px] h-[19px] flex items-center justify-center">
@@ -175,7 +175,7 @@ export default function FAQ() {
                     className: 'transition-[height] duration-300 ease-in-out',
                   }}
                 >
-                  <div className="pb-[2%] text-[1rem] font-normal leading-[30px] tracking-[0.4px] text-[var(--color-faq-text)] font-[var(--font-metropolis)] max-[760px]:text-[0.75rem] max-[760px]:leading-[21px] max-[760px]:my-[5vw]">
+                  <div className="pb-[2%] text-[1rem] font-normal leading-[30px] tracking-[0.4px] text-[var(--color-faq-text)] font-metropolis max-[760px]:text-[0.75rem] max-[760px]:leading-[21px] max-[760px]:my-[5vw]">
                     {answer}
                   </div>
                 </Item>
@@ -225,8 +225,17 @@ export default function FAQ() {
         alt="fish"
         width={1200}
         height={600}
-        className="absolute ml-auto mt-[4vw] bottom-[21vw] left-[4vw] w-[30vw] md:bottom-[16vw] md:right-[51vw] md:w-[24vw] h-auto pointer-events-none animate-fish-wiggle"
+        className="absolute ml-auto mt-[4vw] bottom-[21vw] left-[4vw] w-[30vw] md:bottom-[16vw] md:right-[51vw] md:w-[24vw] h-auto pointer-events-none animate-fish-wiggle origin-top-left"
       />
+
+      <Image
+        src="/Images/faq/water_splash.svg"
+        alt="water_splash"
+        width={1200}
+        height={600}
+        className="absolute bottom-0 left-[12vw] w-[32vw] md:left-[30vw] md:w-[25vw] pointer-events-none"
+      />
+
     </section>
   );
 }
